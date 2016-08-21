@@ -12,7 +12,7 @@
 
 <img alt="R2" src="img/controller_icons/PS3/PS3_R2.png" width="32px"> Place block and right click in menus
 
-<img alt="X" src="img/controller_icons/PS3/PS3_Cross.png" width="32px"> Jump. Double click to start flying in creative mode.
+<img alt="X" src="img/controller_icons/PS3/PS3_Cross.png" width="32px"> Jump. Double-tap to start flying in creative mode.
 
 <img alt="Square" src="img/controller_icons/PS3/PS3_Square.png" width="32px"> Sprint
 
@@ -30,4 +30,4 @@
 
 <img alt="DPad Left" src="img/controller_icons/PS3/PS3_Dpad_Left.png" width="32px"> List players
 
-<img alt="PS" src="img/controller_icons/PS3/PS3_PS.png" width="32px"> Show debug screen
+<img alt="PS" src="img/controller_icons/PS3/PS3_PS.png" width="32px"> Toggle display of debug screen
